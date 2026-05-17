@@ -1,0 +1,2 @@
+# lexi-luxe
+Beauty studio
